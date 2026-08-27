@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv text
+*.ipynb text
+*.json text
+*.png binary
+*.xlsx binary

@@ -1,0 +1,26 @@
+Licensing of the data in this repository
+========================================
+
+The files under data/raw/ are third-party datasets, redistributed here so that the analysis
+can be reproduced from a single clone. They remain under the terms of their original
+providers, recorded per file in data/README.md.
+
+1. La Selva canopy-height and biomass files
+   Clark, D., Clark, D. & Kellner, J. (2021), Dryad, https://doi.org/10.5061/dryad.fn2z34tst
+   CC0 1.0 Universal (public domain dedication). Redistribution unrestricted. Please cite
+   the dataset when reusing it.
+
+2. Trentino files (pellizzano_itc_data.csv, paneveggio_field_data.csv)
+   Dalponte, M. & Coomes, D.A. (2017), Dryad, https://doi.org/10.5061/dryad.hf5rh
+   CC0 1.0 Universal (public domain dedication). Redistribution unrestricted. Please cite
+   the dataset and Dalponte & Coomes (2016), Methods in Ecology and Evolution 7:1236-1245,
+   https://doi.org/10.1111/2041-210X.12575
+
+3. Derived tables (data/derived/), figures, results and documentation
+   Copyright (c) 2026 Azad Rasul, released under the Creative Commons Attribution 4.0
+   International Licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Nothing in item 3 restricts the public-domain status of items 1 and 2: a CC0 dataset stays
+CC0 wherever it is redistributed.
+
+Analysis code is licensed separately under the MIT Licence - see LICENSE.

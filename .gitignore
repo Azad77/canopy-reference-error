@@ -1,0 +1,40 @@
+# ---- manuscript and writing: never committed ----
+manuscript*
+Cover_Letter*
+*.docx
+*.doc
+*.tex
+*.pdf
+manuscript/
+paper/
+submission/
+~$*
+
+# ---- bulky data not used by this analysis ----
+EU_LUCAS_2022_Soil.csv
+EU_LUCAS_2022.zip
+*.zip
+*.tif
+*.tiff
+*.nc
+*.hdf
+
+# ---- regenerated figures (the committed set is in figures/) ----
+results/figs/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ---- os / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

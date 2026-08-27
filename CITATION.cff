@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Ground-reference error limits validation of remotely sensed forest structure: analysis code and data"
+authors:
+  - family-names: Rasul
+    given-names: Azad
+    affiliation: "Soran University"
+    email: azad.rasul@soran.edu.iq
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # fill in
+version: 1.0.0
+date-released: 2026-08-27
+license: MIT
+repository-code: "https://github.com/<your-username>/canopy-reference-error"
+keywords:
+  - forest remote sensing
+  - canopy height
+  - validation
+  - measurement error
+  - reference data
+references:
+  - type: dataset
+    authors:
+      - family-names: Clark
+        given-names: David
+      - family-names: Clark
+        given-names: Deborah
+      - family-names: Kellner
+        given-names: James
+    title: "Canopy height distributions and estimated above-ground biomass across a tropical rain forest landscape in Costa Rica, 1992-2018"
+    year: 2021
+    doi: 10.5061/dryad.fn2z34tst
+  - type: dataset
+    authors:
+      - family-names: Dalponte
+        given-names: Michele
+      - family-names: Coomes
+        given-names: David A.
+    title: "Data from: Tree-centric mapping of forest carbon density from airborne laser scanning and hyperspectral data"
+    year: 2017
+    doi: 10.5061/dryad.hf5rh
