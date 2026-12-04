@@ -23,25 +23,28 @@ norm, and is given.
 | `Estimated_Above-Ground_Biomass_1997-2018.xlsx` | 97,103 stem-years | Biomass dynamics and error attribution |
 | `TRF_Canopy_heights_EAGB_readme_txt.txt` | — | The authors' own README: field protocol and column definitions |
 
-## Trentino, Italian Alps — CC0
+## Trentino, Italian Alps — verified, CC0
 
-> Dalponte, Michele; Coomes, David A. (2017). *Data from: Tree-centric mapping of forest
-> carbon density from airborne laser scanning and hyperspectral data* [Dataset]. Dryad.
-> https://doi.org/10.5061/dryad.hf5rh — CC0 1.0 Universal, confirmed on the record.
+> Dalponte, Michele; Frizzera, Lorenzo; Gianelle, Damiano (2019). *Data from: How to map
+> forest structure from aircraft, one tree at a time* [Dataset]. Dryad.
+> https://doi.org/10.5061/dryad.632dn89 — CC0 1.0 Universal, confirmed on the record.
 >
-> Article: Dalponte, M. & Coomes, D.A. (2016). Tree-centric mapping of forest carbon density
-> from airborne laser scanning and hyperspectral data. *Methods in Ecology and Evolution* 7,
-> 1236–1245. https://doi.org/10.1111/2041-210X.12575
+> Article: Dalponte, M., Frizzera, L. & Gianelle, D. (2018). How to map forest structure from
+> aircraft, one tree at a time. *Ecology and Evolution* 8, 5611–5618.
+> https://doi.org/10.1002/ece3.4089
 
 | File | Contents | Role | Origin |
 |---|---|---|---|
-| `pellizzano_itc_data.csv` | 680 delineated crowns, of which 568 matched to field trees; columns `PlotID, Height_m, CD_m, H_F_m, DBH_F_cm, AGB_F_kg` | The Alpine validation case | `47_validation_plots_ITCs_delineated.csv` from the deposit above, renamed and column-subset locally |
-| `paneveggio_field_data.csv` | 1,174 field trees; columns `PlotID, Height_m, CD_m, DBH_cm, AGB_kg` | Independent allometry for the transfer test | A field-measured-trees file from the same deposit (`47_validation_plots_field_measured_trees.csv` or `52_training_ACS_plots_field_measured_trees.csv`), renamed and column-subset locally |
+| `pellizzano_itc_data.csv` | 680 delineated crowns, of which 568 matched to field trees; columns `PlotID, Height_m, CD_m, H_F_m, DBH_F_cm, AGB_F_kg` | The Alpine validation case | Same file name in the deposit above (30,781 bytes there) |
+| `paneveggio_field_data.csv` | 1,174 field trees; columns `PlotID, Height_m, CD_m, DBH_cm, AGB_kg` | Independent allometry for the transfer test | Same file name in the deposit above (39,116 bytes there) |
 
-Both files carry the deposit's schema; their byte sizes differ from the deposit's because
-columns were dropped when they were prepared. Before submission, open the deposit's README
-files and confirm which source file each corresponds to, then make the two rows above exact.
-The licence conclusion does not depend on which of the two it is — the whole deposit is CC0.
+The files are unmodified. Their sizes here are smaller than on Dryad only because the deposit
+uses Windows (CRLF) line endings and `.gitattributes` stores text files with LF; the
+difference equals the number of lines in each file.
+
+An earlier version of this README attributed these two files to Dalponte & Coomes (2017),
+Dryad doi:10.5061/dryad.hf5rh. That was wrong; the file names, sizes and schema match the
+2019 deposit above.
 
 ## If a file ever comes from a restricted source
 
