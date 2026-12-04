@@ -1,21 +1,23 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Ground-reference error limits validation of remotely sensed forest structure: analysis code and data"
+title: "Heavy-tailed, clustered measurement error in field reference data for validating remotely sensed canopy height: analysis code and data"
 authors:
   - family-names: Rasul
     given-names: Azad
     affiliation: "Soran University"
     email: azad.rasul@soran.edu.iq
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # fill in
-version: 1.0.0
-date-released: 2026-08-27
+    orcid: "https://orcid.org/0000-0001-5141-0577"
+version: 1.1.0
+date-released: 2026-12-04
 license: MIT
-repository-code: "https://github.com/<your-username>/canopy-reference-error"
+repository-code: "https://github.com/Azad77/canopy-reference-error"
 keywords:
   - forest remote sensing
   - canopy height
   - validation
   - measurement error
+  - robust statistics
+  - cluster bootstrap
   - reference data
 references:
   - type: dataset
@@ -33,8 +35,10 @@ references:
     authors:
       - family-names: Dalponte
         given-names: Michele
-      - family-names: Coomes
-        given-names: David A.
-    title: "Data from: Tree-centric mapping of forest carbon density from airborne laser scanning and hyperspectral data"
-    year: 2017
-    doi: 10.5061/dryad.hf5rh
+      - family-names: Frizzera
+        given-names: Lorenzo
+      - family-names: Gianelle
+        given-names: Damiano
+    title: "Data from: How to map forest structure from aircraft, one tree at a time"
+    year: 2019
+    doi: 10.5061/dryad.632dn89

@@ -11,12 +11,12 @@ providers, recorded per file in data/README.md.
    the dataset when reusing it.
 
 2. Trentino files (pellizzano_itc_data.csv, paneveggio_field_data.csv)
-   Dalponte, M. & Coomes, D.A. (2017), Dryad, https://doi.org/10.5061/dryad.hf5rh
+   Dalponte, M., Frizzera, L. & Gianelle, D. (2019), Dryad, https://doi.org/10.5061/dryad.632dn89
    CC0 1.0 Universal (public domain dedication). Redistribution unrestricted. Please cite
-   the dataset and Dalponte & Coomes (2016), Methods in Ecology and Evolution 7:1236-1245,
-   https://doi.org/10.1111/2041-210X.12575
+   the dataset and Dalponte, Frizzera & Gianelle (2018), Ecology and Evolution 8:5611-5618,
+   https://doi.org/10.1002/ece3.4089
 
-3. Derived tables (data/derived/), figures, results and documentation
+3. Derived tables (results/), figures, results and documentation
    Copyright (c) 2026 Azad Rasul, released under the Creative Commons Attribution 4.0
    International Licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
